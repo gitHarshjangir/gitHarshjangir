@@ -6,6 +6,8 @@ I build AI tools that turn messy real-world input into reliable output, and I me
 
 🟢 **Open to full-time AI Engineer / LLM Application roles** · Remote or India
 
+📄 **[Resume (PDF)](Harsh_Jangir_Resume_AI_Engineer.pdf)** · [LinkedIn](https://www.linkedin.com/in/harsh-jangir-i369)
+
 ---
 
 ## Featured work
