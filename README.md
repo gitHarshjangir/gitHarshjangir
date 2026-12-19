@@ -20,20 +20,17 @@ Turns digital and scanned invoices into clean Excel with no per-supplier templat
 
 `Python` `pdfplumber` `RapidOCR` `Streamlit` `pytest`
 
-### [Osho Player](https://github.com/gitHarshjangir/Osho-player) · [live app](https://oshoplayer.vercel.app)
-Installable audio-streaming PWA that I use every day: accounts, premium access, signed-URL streaming, ambient sound mixer, push notifications and an admin portal.
+### [Hinglish Voice Receptionist](https://github.com/gitHarshjangir/voice-receptionist) · in progress
+Books, moves and cancels clinic appointments in Hindi, English and Hinglish. The LLM talks, the code decides: nothing is saved without a clear yes, and dates and Hindi clock words are parsed in code. Works in text today, speech is next.
+- Eval of **50 scripted conversations**, judged by what is in the database, not by what the AI says
 
-`React` `Vite` `Supabase` `Cloudflare R2` `Vercel serverless` `Web Push`
+`Python` `Gemini` `Tool calling` `SQLite` `pytest`
 
-### [Ayur-Healbot](https://github.com/gitHarshjangir/Ayur-Healbot)
-Symptom-based disease classifier (Naive Bayes, 132 features, 41 classes) with Ayurvedic remedy notes. Learning project, documented with its limits.
+### [Bug-Fix Agent](https://github.com/gitHarshjangir/bugfix-agent) · in progress
+Reads a bug report, finds the code, writes a fix and runs the tests in a locked-down Docker container. A person decides whether to merge.
+- Eval of **30 seeded bugs**, each judged by a hidden test the agent never sees. Not yet run with a real model
 
-`scikit-learn` `pandas` `Streamlit`
-
-### [Song Recommendation System](https://github.com/gitHarshjangir/song-recommendation-system)
-Content-based recommender for classic Hindi songs using TF-IDF and cosine similarity.
-
-`scikit-learn` `Streamlit`
+`Python` `Gemini` `AI agents` `BM25 code search` `Docker`
 
 ---
 
@@ -41,7 +38,7 @@ Content-based recommender for classic Hindi songs using TF-IDF and cosine simila
 
 | Area | Tools |
 |---|---|
-| AI / ML | Python, scikit-learn, NLP, LLM APIs, OCR, document data extraction, model evaluation |
+| AI / ML | Python, scikit-learn, NLP, LLM APIs, tool calling, AI agents, OCR, document data extraction, model evaluation |
 | Data | pandas, NumPy |
 | Apps | Streamlit, React, Vite, PWAs |
 | Backend & cloud | Node.js, REST APIs, Vercel serverless, Supabase (Postgres, Auth), Cloudflare R2 / S3 |
@@ -49,8 +46,8 @@ Content-based recommender for classic Hindi songs using TF-IDF and cosine simila
 
 ## Currently working on
 
-- Adding an **LLM fallback** to the invoice extractor, with an evaluation of rule-based vs LLM vs hybrid (accuracy, cost, speed)
-- A **RAG + agent** project that matches job descriptions to a candidate profile
+- **Voice Receptionist:** adding speech, and publishing the full eval results
+- **Bug-Fix Agent:** running the 30-bug eval and opening draft pull requests
 
 ## How I work
 
